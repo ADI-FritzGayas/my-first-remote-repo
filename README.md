@@ -1,20 +1,11 @@
 # My Git Project
+This is my first Git project in a remote repository. I want to see this README file in my GitHub account.
 
-This is my first Git project in a remote repository. I want to see this README file in my Github account.
+## Project Notes
+- Fritz was here trying git switch master
+- Fritz was here trying git checkout -b feature/print-my-name to switch to a new branch
+- and others
 
-<<<<<<< HEAD
-Fritz was here trying git switch master
-=======
-## Hello World in Python
-
-Here's a simple Python script that prints "Hello, World!" to a console:
-
-```python
-# hello_world.py
-
-def main():
-    print("Hello, World!")
-
-if __name__ == "__main__":
-    main()
->>>>>>> bb47d22 (Add details about new print hello world feature to README)
+## Python Files
+- hello_world.py
+- print_my_name.py
