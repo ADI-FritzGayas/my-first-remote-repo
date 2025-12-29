@@ -1,6 +1,6 @@
 # My Git Project
 
-This is my first Git project in a local repository
+This is my first Git project in a remote repository. I want to see this README file in my Github account.
 
 <<<<<<< HEAD
 Fritz was here trying git switch master
